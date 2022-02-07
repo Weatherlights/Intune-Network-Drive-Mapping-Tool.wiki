@@ -52,3 +52,6 @@ This is how the Intune Network Drive Mapping checks for new drives:
 
 #### How can I verify that the configuration is already active?
 You check the following registry key: HKEY_CURRENT_USER\Software\Policies\weatherlights.com
+
+#### Where can I find the log files in case I need to do some more debugging?
+You can find the log in the following folder: `%LOCALAPPDATA%Packages\HaukeGtze.IntuneNetworkDriveMapping_6bk20wvc8rfx2\LocalCache\Roaming\weatherlights\NetworkShareMapper`.
