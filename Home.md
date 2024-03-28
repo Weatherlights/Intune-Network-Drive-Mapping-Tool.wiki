@@ -1,11 +1,18 @@
 # Approve the INDM-App from the Microsoft Store
-Sign in to the Microsoft Store for Business and approve the Intune Network Drive Mapping App.
+The easiest way to deploy the Intune Network Drive Mapping agent is to use the Microsoft Store app (New) type in Intune. This way you will always get the latest release and automatic updates through the Microsoft Store and reduce service tasks.
 
-<a href="https://businessstore.microsoft.com/store/details/networkdrivemapping/9NWVZR414XS6"><img src="https://developer.microsoft.com/store/badges/images/English_get-it-from-MS.png" alt="Get it from Microsoft" width="280"/></a>
+To deploy the App using the Microsoft Store follow these simple steps:
 
-# Assign the App from Microsoft Intune
+1. Create a new app and select the app type **Microsoft Store app (New)**.
 
-Once the App is synchronized to the Microsoft Intune Apps you can assign it as required.
+2. Click on **Search** the Microsoft Store app (new) and search for the **Intune Network Drive Mapping** App from the search field. Select the **Intune Network Drive Mapping** entry and click the Select button.
+
+3. Customize entries as they fit your needs and click **Next** to continue.
+
+4. You can chose to **assign Scope Tags** or **assign the app** directly to a group.
+
+5. Finish the Wizard by clicking Create.
+
 
 # Setup Autostart
 The Network Drive Mapping App will register itself as an automatic startup app. However the autostart is disabled as long as the app has not been started at least once or has an explicit permission. To grant the app an explicit permission we need to setup a Restriction profile in Microsoft Intune.
