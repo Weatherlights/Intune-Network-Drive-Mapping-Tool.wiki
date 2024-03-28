@@ -1,4 +1,4 @@
-# Approve the INDM-App from the Microsoft Store
+# Deploy the App using the Microsoft Store app (new) app type
 The easiest way to deploy the Intune Network Drive Mapping agent is to use the Microsoft Store app (New) type in Intune. This way you will always get the latest release and automatic updates through the Microsoft Store and reduce service tasks.
 
 To deploy the App using the Microsoft Store follow these simple steps:
