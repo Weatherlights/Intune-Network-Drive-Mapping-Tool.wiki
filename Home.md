@@ -20,7 +20,7 @@ The Network Drive Mapping App will register itself as an automatic startup app. 
 You can create a new restriction profile or use an existing one. To permit the app you have to go into the App Store section and enter the following value to the startup apps textarea: <em>HaukeGtze.IntuneNetworkDriveMapping_6bk20wvc8rfx2</em>
 <img src="https://github.com/Weatherlights/Intune-Network-Drive-Mapping-Tool/blob/7279c1542c8f514511c25afbfe58b4bd7061d54c/Documentation/img/configurestartup.png" alt="Configure startup app"/>
 
-# Setup the ADMX-Template
+# Setup the ADMX-Template (Old method using custom profile)
 Next you need to download and install the ADMX-Template using ADMX-Ingestion. To do this follow these simple steps:
 1. Create a custom Windows 10 profile in Microsoft Intune
 2. Add a new entry to this profile and fill in the values as followed:
@@ -31,7 +31,7 @@ Next you need to download and install the ADMX-Template using ADMX-Ingestion. To
 
 You can now proceed by saving the profile read the next section about configuration and add those values to the profile aswell.
 
-# Configure Intune Network Drive Mapping
+# Configure Intune Network Drive Mapping (Old method using custom profile)
 To configure the Intune Network Drive Mapping you can create a new Windows 10 custom profile or use the one that ingested the ADMX file. You can add a new entry for each property you want to configure and enter the following values:
 <table><tr><th>OMA-URI</th><th>Description</th><th>Default</th><th>Sample</th></tr>
   <tr><td>./User/Vendor/MSFT/Policy/Config/weatherlights~Policy~IntuneNetworkShareMapper~Configuration/Enabled</td><td>Activates the Intune Network Drive Mapping.</td><td>Disabled</td><td>&lt;enabled/&gt; or &lt;disabled/&gt;</td></tr>
