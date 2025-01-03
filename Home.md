@@ -24,7 +24,7 @@ This is how the Intune Network Drive Mapping checks for new drives:
 # Old method - Using the **Intune Network Drive Mapping** tool within your Microsoft Tenant
 > **Important:** With this configuration method, you can create a policy with multiple drives, but you can't add further network mappings with additional policies. A user can only use one policy at a time. **If you want to assign network drives dynamically and via multiple policies, please use the new method based on a customized ADMX template.**
 
-## Old method - Brief description:
+## Old method - Brief description
 1. Distribute the “Intune Network Drive Mapping” application as a new Microsoft Store app in Microsoft Intune on your end devices.
 2. Setup the ADMX-Template (old method using custom profile and ADMX-Ingestion)
 3. Configure Intune Network Drive Mapping (old method using custom profile)
@@ -78,12 +78,10 @@ To configure the Intune Network Drive Mapping you can create a new Windows 10 cu
    <img src="https://github.com/Weatherlights/Intune-Network-Drive-Mapping-Tool/blob/27749ebfe8da8cdb6807b0b1c04d4aa1b9abfe4f/Documentation/img/editrow.png" alt="Adding a row"/> 
 
 
-
-
 # New method - Using the **Intune Network Drive Mapping** tool within your Microsoft Tenant
 > **Important:** With this configuration method, you can create multiple policies with multiple drives **and** you can add multiple network mapping polices to your users.
 
-## New method - Brief description:
+## New method - Brief description
 1. Distribute the “Intune Network Drive Mapping” application as a new Microsoft Store app in Microsoft Intune on your end devices.
 2. Import ADMX and ADML templates.
 3. Create a new policy and configure the desired drive connection.
